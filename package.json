@@ -1,0 +1,30 @@
+{
+  "name": "pi-notification",
+  "version": "1.0.0",
+  "description": "Pi extension for desktop notifications with Superset, OSC, and native macOS support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "pi",
+    "notification",
+    "superset",
+    "osc",
+    "macos"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.6.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": ">=0.60.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
